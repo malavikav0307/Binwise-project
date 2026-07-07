@@ -1,0 +1,7 @@
+Flask==3.0.3
+Pillow==10.4.0
+numpy==1.26.4
+
+# Recommended: enables real object-recognition (MobileNetV2 / ImageNet)
+# for accurate bottle/can/carton detection. Without it, the app still
+# runs but falls back to a less accurate color/texture heuristic.
